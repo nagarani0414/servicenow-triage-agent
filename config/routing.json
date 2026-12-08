@@ -47,8 +47,8 @@
                               {"name":"Archana","sys_id":""}],
                 "project_name":"Icertis","service_offering":"Icertis No-Prod"},
                 {"assignees":[{"name":"Haritha","sys_id":""}],
-                "project_name":"Pisces","service_offering":"Pisces_prod"},
-                {"assignees":[{"name":"Iyswarya","sys_id":""}],
+                "project_name":"Pisces","service_offering":"Pisces PROD"},
+                {"assignees":[{"name":"Example Person","sys_id":""}],
                 "project_name":"EXAMPLE project - delete me",
                 "service_offering":"EXAMPLE offering - delete me"}],
                 "limits":{

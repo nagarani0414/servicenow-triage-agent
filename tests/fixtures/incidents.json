@@ -1,0 +1,1 @@
+{"_note":"Synthetic fixture for local webhook testing. POST this to /api/v1/incident-event with DRY_RUN=true.","event":"created","number":"INC0012345","sys_id":"9d5c8a1f2b3e4d5f6a7b8c9d0e1f2a3b"}
